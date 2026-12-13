@@ -3,7 +3,7 @@
 
 package:
   name: r-clinfun
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 65befd7be66d3fd86843f4042c26cee8d60aac89918db98e984079e9b3aa5e19
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
